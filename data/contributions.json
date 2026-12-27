@@ -1,49 +1,14 @@
 {
  "user": "polintosh",
- "generated": "2026-12-26",
- "total": 1675,
- "current_streak": 11,
+ "generated": "2026-12-27",
+ "total": 1691,
+ "current_streak": 12,
  "longest_streak": 64,
  "best_day": {
   "date": "2026-11-19",
   "count": 129
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-28",
    "level": 0,
@@ -1861,6 +1826,11 @@
   },
   {
    "date": "2026-12-26",
+   "level": 1,
+   "count": 16
+  },
+  {
+   "date": "2026-12-27",
    "level": 0,
    "count": 0
   }
